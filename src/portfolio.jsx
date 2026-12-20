@@ -1,3 +1,7 @@
+import p1 from "./assets/p1.png";
+import p2 from "./assets/p2.png";
+import p3 from "./assets/p3.png";
+
 const COLORS = {
   React: "#61A5A0",
   "Next.js": "#344E41",
@@ -20,7 +24,7 @@ const COLORS = {
 const PROJECTS = [
   {
     title: "Where We Park",
-    img: "./assets/p1.png",
+    img: p1,
     description:
       "A parking rental platform that connects parking spot owners with drivers looking for convenient parking.",
     tags: [
@@ -38,7 +42,7 @@ const PROJECTS = [
   },
   {
     title: "Women Tech Power",
-    img: "./assets/p3.png",
+    img: p3,
     description:
       "A web platform dedicated to supporting and empowering women in technology through educational resources, networking, mentorship, and professional development.",
     tags: ["PHP"],
@@ -48,7 +52,7 @@ const PROJECTS = [
   },
   {
     title: "E-Commerce Shoe Shop",
-    img: "./assets/p2.png",
+    img: p2,
     description:
       "A modern and responsive fashion e-commerce website built with React, featuring Home, About, Men, and Women sections. Users can browse products, filter items, and view individual product pages.",
     tags: ["React", "Node.js", "PostgreSQL", "Supabase", "Vercel"],
