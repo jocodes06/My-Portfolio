@@ -20,7 +20,7 @@ const COLORS = {
 const PROJECTS = [
   {
     title: "Where We Park",
-    img: "src/assets/p1.png",
+    img: "./assets/p1.png",
     description:
       "A parking rental platform that connects parking spot owners with drivers looking for convenient parking.",
     tags: [
@@ -38,7 +38,7 @@ const PROJECTS = [
   },
   {
     title: "Women Tech Power",
-    img: "src/assets/p3.png",
+    img: "./assets/p3.png",
     description:
       "A web platform dedicated to supporting and empowering women in technology through educational resources, networking, mentorship, and professional development.",
     tags: ["PHP"],
@@ -48,7 +48,7 @@ const PROJECTS = [
   },
   {
     title: "E-Commerce Shoe Shop",
-    img: "src/assets/p2.png",
+    img: "./assets/p2.png",
     description:
       "A modern and responsive fashion e-commerce website built with React, featuring Home, About, Men, and Women sections. Users can browse products, filter items, and view individual product pages.",
     tags: ["React", "Node.js", "PostgreSQL", "Supabase", "Vercel"],
